@@ -1,0 +1,11 @@
+# Dependances installees par Composer
+/vendor/
+
+# Base de donnees SQLite locale (se recree avec : php bin/init-db.php)
+/data/*.db
+
+# Editeurs et systemes
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
