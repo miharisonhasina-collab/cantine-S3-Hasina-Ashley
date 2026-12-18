@@ -1,15 +1,5 @@
 <?php
-/**
- * Page unique de la cantine (fournie dans le projet de depart).
- *
- * Variables attendues :
- *   $reservations : liste des reservations (tableaux associatifs)
- *   $menus        : liste des menus (code, libelle, prix)
- *   $message      : texte a afficher apres une action (ou null)
- *   $type         : 'succes' ou 'erreur' (ou null)
- *   $saisie       : valeurs a remettre dans le formulaire (ou [])
- *   $dateJour     : date du jour passee en parametre (AAAA-MM-JJ)
- */
+
 $e = static fn ($valeur): string => htmlspecialchars((string) $valeur, ENT_QUOTES, 'UTF-8');
 $ariary = static fn ($n): string => number_format((int) $n, 0, '', ' ') . ' Ar';
 $message = $message ?? null;

@@ -17,8 +17,8 @@ Adresse du depot public :
 
 ```php
 Flight::route('POST /reserver', function () {
-    $donnees = Flight::request()->data->getData();   // tableau : nom du champ => valeur
-    $client = $donnees['client'] ?? '';              // '' si le champ est absent
+    $donnees = Flight::request()->data->getData();   
+    $client = $donnees['client'] ?? '';              
 
   
 
